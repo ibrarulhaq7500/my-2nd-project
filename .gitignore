@@ -1,2 +1,7 @@
 passwords/
+<<<<<<< HEAD
 *.js
+=======
+*.css
+note.js
+>>>>>>> parent of 36cbe31 (main0)
